@@ -1,0 +1,3 @@
+# Faux positifs de gitleaks relus le 8 décembre 2026 : certificat « snakeoil » de démonstration, public par nature.
+# Une ligne par trouvaille : commit:fichier:règle:ligne.
+49fff001b8474e1b84e930cee0002ab3ce4d90ef:.docker/assets/certs/ssl-cert-snakeoil.key:private-key:1
